@@ -1,3 +1,8 @@
+
+
+# !!! LEGACY V1 !!!
+## Esta es la versión LEGACY 1.0 de este proyecto. Esta versión ya no se actualiza y es obsoleta. Para ir a la versión más reciente, nueva y mejorada, accede a [wireguard-key-manager-2](https://github.com/PiporGames/wireguard-key-manager-2/)
+
 # WireGuard Key Manager
 
 Este proyecto es una herramienta para la gestión automatizada de llaves y configuraciones de clientes WireGuard.  
