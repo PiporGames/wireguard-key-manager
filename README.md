@@ -98,3 +98,7 @@ sudo ./install-service.sh
 ```
 
 Esto instalará y activará el servicio `wireguard-keymanager`. El servidor escuchará por defecto en el puerto **9999** (o el especificado en el script).
+
+#### Uso responsable de la IA
+
+> Este proyecto ha sido construido en su totalidad utilizando inteligencia artificial, siendo supervisado y controlado por humanos de verdad.
